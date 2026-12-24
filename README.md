@@ -13,6 +13,7 @@
 
 - [IP 四联展板与鼠标集群视频工作流](工具与工作流/ip-exhibition-boards/) · Python、SVG 与 Illustrator 分层出片，附云朵放映社样例、94 份独立 SVG 和 30 秒演示视频。
 - [《锦纹寻踪》 · 侗锦剧情解谜](%E4%BA%A4%E4%BA%92%E4%B8%8E%203D/jinwen-xunzong/) · 原版 Windows 课程 Demo，附设计展板、美术和视频素材。
+- [片歇 SLOAF · 吐司与咖啡品牌设计](%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/sloaf/) · 从两片敷面膜的吐司出发，延展到外带包装、门店与食物字体。[浏览完整案例](https://zephyraaaaa.github.io/portfolio/%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/sloaf/)
 - [涪满江榨菜系列包装设计](%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/fulmanjiang/) · 重庆涪满江生态农业科技有限公司委托的产教融合项目，含礼盒、袋装、罐装和展陈实拍。
 - [侗乡香——三江糯米产品包装系列](%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/sanjiang-rice/) · 米兰设计周获奖作品。
 - [Upwork 五个案例 · Form & Grove](%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/upwork-five-cases/) · 品牌、包装与体验设计概念。
