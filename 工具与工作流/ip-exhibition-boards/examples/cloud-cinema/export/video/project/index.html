@@ -9,20 +9,21 @@ if(!location.search.includes('render')){
   const audio=document.querySelector('audio'),bar=document.querySelector('#bar');
   let start=performance.now(),was=false;
   audio.loop=true;
+  let previewSeeked=false;
   function currentTime(){
    return was?audio.currentTime:((performance.now()-start)/1000)%30
   }
   function seek(t){
    const target=Math.max(0,Math.min(29.97,t));
    if(was)audio.currentTime=target;
-   else start=performance.now()-target*1000
+   else{start=performance.now()-target*1000;previewSeeked=true}
   }
   function tick(){
    let t=currentTime();
    draw(t);bar.style.width=(t/30*100)+'%';requestAnimationFrame(tick)
   }
   function toggle(){
-   if(!was){audio.currentTime=0;was=true}
+   if(!was){audio.currentTime=previewSeeked?currentTime():0;was=true}
    if(audio.paused)audio.play();else audio.pause()
   }
   document.onclick=toggle;document.onkeydown=e=>{
