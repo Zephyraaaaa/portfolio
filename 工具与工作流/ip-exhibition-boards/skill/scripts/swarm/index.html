@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>IP 展板 · 光标协作</title>
+<style>html,body{margin:0;background:#181818;width:100%;height:100%;overflow:hidden}body{display:grid;place-items:center}canvas{display:block;width:min(100vw,177.7778vh);height:auto;cursor:none}#bar{position:fixed;left:0;bottom:0;height:3px;background:#49dabc}</style>
+<canvas id="screen" width="1920" height="1080"></canvas><div id="bar"></div><audio src="audio/mix.wav" preload="auto"></audio>
+<script src="art.js"></script><script src="editor.js"></script><script src="movie.js"></script><script src="motion.js"></script><script src="composite.js"></script>
+<script>
+document.title=ART.title+' · 鼠标集群';
+if(!location.search.includes('render')){
+ window.ready.then(()=>{
+  const audio=document.querySelector('audio'),bar=document.querySelector('#bar');
+  let start=performance.now(),was=false;
+  function tick(){
+   let t=was?audio.currentTime:((performance.now()-start)/1000)%30;
+   draw(t);bar.style.width=(t/30*100)+'%';requestAnimationFrame(tick)
+  }
+  function toggle(){
+   if(!was){audio.currentTime=0;was=true;audio.loop=true}
+   if(audio.paused)audio.play();else audio.pause()
+  }
+  document.onclick=toggle;document.onkeydown=e=>{
+   if(e.code==='Space'){e.preventDefault();toggle()}
+   if(e.key==='Home'){was=true;audio.currentTime=0}
+   if(e.key.startsWith('Arrow')){was=true;audio.currentTime=Math.max(0,Math.min(29.97,audio.currentTime+(e.key==='ArrowLeft'?-.5:.5)))}
+  };tick();
+ })
+}
+</script></html>

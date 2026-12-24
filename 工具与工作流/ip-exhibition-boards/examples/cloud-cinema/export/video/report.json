@@ -1,0 +1,91 @@
+{
+  "title": "云朵放映社",
+  "boards": [
+    "01  角色设定",
+    "02  十幕山野电影",
+    "03  把电影装进口袋",
+    "04  散场后的玩伴"
+  ],
+  "images": 3,
+  "sample_frames": [
+    63,
+    195,
+    324,
+    429,
+    501,
+    594,
+    717,
+    795,
+    879
+  ],
+  "videos": [
+    {
+      "file": "cursor-swarm.mp4",
+      "frames": 900,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 30.0,
+      "duration": 30.0,
+      "codec": "h264",
+      "audio_codec": "aac",
+      "pix_fmt": "yuv420p(tv, bt709/unknown/unknown, progressive)"
+    }
+  ],
+  "animation": {
+    "pieces": 482,
+    "leads": [
+      30,
+      30,
+      26,
+      40
+    ],
+    "boards": [
+      {
+        "name": "01  角色设定",
+        "items": 661,
+        "pieces": 73,
+        "objects": 660,
+        "backgrounds": 1,
+        "paper": "#181432",
+        "start": 2.66,
+        "end": 11.99,
+        "tasks": 60
+      },
+      {
+        "name": "02  十幕山野电影",
+        "items": 1585,
+        "pieces": 115,
+        "objects": 1584,
+        "backgrounds": 1,
+        "paper": "#181432",
+        "start": 12.58,
+        "end": 17.11,
+        "tasks": 24
+      },
+      {
+        "name": "03  把电影装进口袋",
+        "items": 1947,
+        "pieces": 204,
+        "objects": 1946,
+        "backgrounds": 1,
+        "paper": "#181432",
+        "start": 17.67,
+        "end": 22.12,
+        "tasks": 20
+      },
+      {
+        "name": "04  散场后的玩伴",
+        "items": 1782,
+        "pieces": 90,
+        "objects": 1781,
+        "backgrounds": 1,
+        "paper": "#181432",
+        "start": 22.65,
+        "end": 27.03,
+        "tasks": 22
+      }
+    ]
+  }
+}

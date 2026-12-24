@@ -1,0 +1,10 @@
+﻿1600 x 2256 layout units, 1 pt/unit
+RGB screen document. Check raster resolution, color profile and bleed before printing.
+01  角色设定  {'rect': 103, 'text': 40, 'poly': 391, 'image': 1, 'ellipse': 126}
+02  十幕山野电影  {'rect': 372, 'text': 60, 'poly': 730, 'ellipse': 423}
+03  把电影装进口袋  {'rect': 340, 'text': 80, 'poly': 1087, 'ellipse': 440}
+04  散场后的玩伴  {'rect': 225, 'text': 24, 'poly': 1145, 'image': 2, 'ellipse': 386}
+Fonts: Arial-BoldMT, Impact, MicrosoftYaHei, MicrosoftYaHei-Bold
+01  角色设定 / 主题场景 (assets/image-01.png): 1536 x 1024 px, 121 ppi at AI document size
+04  散场后的玩伴 / 产品概念图 (assets/image-02.png): 1536 x 1024 px, 150 ppi at AI document size
+04  散场后的玩伴 / 产品概念图 (assets/image-03.png): 1536 x 1024 px, 150 ppi at AI document size

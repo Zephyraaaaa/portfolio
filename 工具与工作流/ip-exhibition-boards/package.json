@@ -1,0 +1,9 @@
+{
+  "name": "ip-exhibition-boards-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Four-board IP design workflow and cursor animation example",
+  "devDependencies": {
+    "playwright-core": "1.65.0"
+  }
+}

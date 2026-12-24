@@ -1,0 +1,7 @@
+# Preserve native design and media bytes on Windows checkouts.
+*.ai binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.wav binary

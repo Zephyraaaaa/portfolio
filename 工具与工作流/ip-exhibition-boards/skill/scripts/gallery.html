@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IP 素材索引</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1650px;padding:24px 4vw 6vw;font:16px/1.5 "Microsoft YaHei",sans-serif;color:#211e35;background:#f7f4ee}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}h1{letter-spacing:-.04em;margin:8px 0}
+input,button{font:inherit;border:1px solid #c7c5bd;padding:6px 12px;border-radius:5px;color:inherit;background:#fff}input{max-width:100%;padding:10px 16px}button{cursor:pointer;font-size:14px}
+button[aria-pressed=true]{background:#24203a;border-color:#24203a;color:#fff}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin:24px 0 10px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:18px}
+a{display:block;text-decoration:none;color:inherit}img{display:block;width:100%;object-fit:contain;height:230px;padding:12px;margin-bottom:10px;background:#e6e3da;border-radius:4px}
+a:hover img{outline:2px solid #29203d}span,p{color:#605971;font-size:14px}strong{display:block;overflow-wrap:anywhere}a[hidden]{display:none}
+</style>
+<header><h1>IP 素材索引</h1><input type="search" placeholder="搜名称、类别或编号" aria-label="搜索素材"></header>
+<nav aria-label="素材类型"></nav>
+<p aria-live="polite"></p>
+<main>
+<!-- COLLECTION -->
+</main>
+<script>
+const items = [...document.querySelectorAll('main a')], search=document.querySelector('input'), nav=document.querySelector('nav')
+let group='全部'
+function render(){
+ let n=0
+ const q=search.value.trim().toLowerCase()
+ for(const item of items){
+  item.hidden=(group!=='全部' && group!==item.dataset.group)||!item.textContent.toLowerCase().includes(q)
+  if(!item.hidden)n++
+ }
+ for(const button of nav.children)button.setAttribute('aria-pressed',button.textContent===group)
+ document.querySelector('p').textContent=n+' / '+items.length+' 项　点击预览可打开独立 SVG。'
+}
+for(const g of new Set(['全部',...items.map(t=>t.dataset.group)])){
+ const button=document.createElement('button')
+ button.textContent=g
+ button.onclick=()=>{group=g;render()}
+ nav.appendChild(button)
+}
+search.oninput=render
+render()
+</script>
+</html>

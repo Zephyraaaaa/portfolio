@@ -1,0 +1,124 @@
+{
+  "title": "潮汐邮局",
+  "english": "TIDE POST",
+  "signature": "ISLAND MAIL SERVICE     /     VOL. 01",
+  "colors": [
+    "#FFF7E6",
+    "#103574",
+    "#E84126"
+  ],
+  "hero": "原始素材/shore.png",
+  "family": "原始素材/crew.png",
+  "product": "原始素材/collectibles.png",
+  "space": "原始素材/kiosk.png",
+  "slogan": "一封信，赶四班潮。",
+  "intro": [
+    "退潮时，寄居蟹从沙滩捡起一封没有地址的信。",
+    "四个小邮差接力，赶在天黑前把它送到灯塔。"
+  ],
+  "sections": [
+    [
+      "主视觉与角色家族",
+      "01    VISUAL IDENTITY",
+      ""
+    ],
+    [
+      "海岸邮差图鉴",
+      "02    THE MAIL CREW",
+      "四位邮差的日常与出勤装扮"
+    ],
+    [
+      "潮来有信",
+      "03    POSTER SERIES",
+      "从退潮的海滩，到亮灯的塔楼"
+    ],
+    [
+      "从信封到海岸",
+      "04    OBJECTS & SPACE",
+      "把寄信的仪式带回海边"
+    ]
+  ],
+  "series": [
+    [
+      "第一辑   /   邮差肖像",
+      "A     CHARACTER PRINTS"
+    ],
+    [
+      "第二辑   /   送信途中",
+      "B     ACTION PRINTS"
+    ]
+  ],
+  "roles": [
+    {
+      "name": "壳壳",
+      "en": "SHELL",
+      "color": "#FFAD79",
+      "job": "海滩收信员",
+      "detail": "把信夹在螯里，出勤时戴上蓝色邮帽。",
+      "time": "06:10",
+      "beat": "沙滩拾信",
+      "line": "第一枚邮戳落在贝壳上。",
+      "art": "角色/1-常态.png",
+      "alt": "角色/1-出勤.png"
+    },
+    {
+      "name": "泡芙",
+      "en": "PUFF",
+      "color": "#8DD9FF",
+      "job": "海峡摆渡员",
+      "detail": "两扇金色小鳍划开浪花，邮包贴在胸前。",
+      "time": "09:30",
+      "beat": "越过浅湾",
+      "line": "小小邮包穿过了海峡。",
+      "art": "角色/2-常态.png",
+      "alt": "角色/2-出勤.png"
+    },
+    {
+      "name": "白羽",
+      "en": "GULL",
+      "color": "#FFDA69",
+      "job": "顺风投递员",
+      "detail": "翅尖蘸着海蓝，起飞前系好红领巾。",
+      "time": "14:20",
+      "beat": "借风起飞",
+      "line": "海鸥沿着风向找到灯塔。",
+      "art": "角色/3-常态.png",
+      "alt": "角色/3-出勤.png"
+    },
+    {
+      "name": "小号",
+      "en": "TOOT",
+      "color": "#FFAEB1",
+      "job": "灯塔报信员",
+      "detail": "挥动柔软的小腕足，吹响抵达的号角。",
+      "time": "18:45",
+      "beat": "灯塔报到",
+      "line": "号声响起，守塔人拆开信。",
+      "art": "角色/4-常态.png",
+      "alt": "角色/4-出勤.png"
+    }
+  ],
+  "applications": [
+    {
+      "title": "海岛集邮盒",
+      "en": "PACKAGING  /  PINS",
+      "lines": [
+        "邮票齿边围出一扇窗，",
+        "每个伙伴都有专属邮票。",
+        "打开盒子，别上徽章。"
+      ],
+      "status": "包装概念图"
+    },
+    {
+      "title": "海边寄信站",
+      "en": "POP-UP  /  KIOSK",
+      "lines": [
+        "把信封折角放大成屋顶，",
+        "沿着红蓝斜纹走到窗口，",
+        "盖好邮戳，再投进红箱。"
+      ],
+      "status": "空间概念图"
+    }
+  ]
+}
+

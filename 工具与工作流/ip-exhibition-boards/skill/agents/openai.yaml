@@ -1,0 +1,4 @@
+interface:
+  display_name: "IP 四联展板设计"
+  short_description: "从主题和参考图创作 IP 素材，导出分层 Illustrator 四联展板和鼠标集群排版视频"
+  default_prompt: "用 $ip-exhibition-boards 根据我的主题和参考图做原创 IP 全案，交付四张展板、分层 AI、单项素材和对应的鼠标集群视频。"

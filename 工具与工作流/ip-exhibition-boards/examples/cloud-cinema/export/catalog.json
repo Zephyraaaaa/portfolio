@@ -1,0 +1,771 @@
+{
+  "counts": {
+    "views": 6,
+    "expressions": 12,
+    "characters": 10,
+    "posters": 10,
+    "cards": 10,
+    "stickers": 1,
+    "magnets": 4,
+    "covers": 6,
+    "straps": 4,
+    "notebooks": 7,
+    "charms": 14,
+    "shakers": 4,
+    "rockers": 6
+  },
+  "assets": [
+    {
+      "name": "柠团 · 正面",
+      "file": "views/views-01.svg",
+      "width": 232,
+      "height": 232,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 侧面",
+      "file": "views/views-02.svg",
+      "width": 232,
+      "height": 232,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 背面",
+      "file": "views/views-03.svg",
+      "width": 232,
+      "height": 232,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 正面",
+      "file": "views/views-04.svg",
+      "width": 232,
+      "height": 232,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 侧面",
+      "file": "views/views-05.svg",
+      "width": 232,
+      "height": 232,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 背面",
+      "file": "views/views-06.svg",
+      "width": 232,
+      "height": 232,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 开心",
+      "file": "expressions/expressions-01.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 惊讶",
+      "file": "expressions/expressions-02.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 犯困",
+      "file": "expressions/expressions-03.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 委屈",
+      "file": "expressions/expressions-04.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 期待",
+      "file": "expressions/expressions-05.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "柠团 · 得意",
+      "file": "expressions/expressions-06.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 开心",
+      "file": "expressions/expressions-07.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 惊讶",
+      "file": "expressions/expressions-08.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 犯困",
+      "file": "expressions/expressions-09.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 委屈",
+      "file": "expressions/expressions-10.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 期待",
+      "file": "expressions/expressions-11.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "莓卷 · 得意",
+      "file": "expressions/expressions-12.svg",
+      "width": 198,
+      "height": 198,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "01 · 导演",
+      "file": "characters/characters-01.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "02 · 编剧",
+      "file": "characters/characters-02.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "03 · 摄影师",
+      "file": "characters/characters-03.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "04 · 录音师",
+      "file": "characters/characters-04.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "05 · 灯光师",
+      "file": "characters/characters-05.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "06 · 美术师",
+      "file": "characters/characters-06.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "07 · 放映员",
+      "file": "characters/characters-07.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "08 · 检票员",
+      "file": "characters/characters-08.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "09 · 小吃摊主",
+      "file": "characters/characters-09.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "10 · 观众",
+      "file": "characters/characters-10.svg",
+      "width": 228,
+      "height": 228,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "01 · 山顶取景",
+      "file": "posters/posters-01.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "02 · 窗边的剧本",
+      "file": "posters/posters-02.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "03 · 花海开拍",
+      "file": "posters/posters-03.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "04 · 森林收声",
+      "file": "posters/posters-04.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "05 · 点亮黄昏",
+      "file": "posters/posters-05.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "06 · 云朵调色",
+      "file": "posters/posters-06.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "07 · 胶片转起来",
+      "file": "posters/posters-07.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "08 · 山顶检票口",
+      "file": "posters/posters-08.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "09 · 爆米花之夜",
+      "file": "posters/posters-09.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "10 · 星空首映",
+      "file": "posters/posters-10.svg",
+      "width": 288,
+      "height": 481,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "小卡 01 · 导演",
+      "file": "cards/cards-01.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 02 · 编剧",
+      "file": "cards/cards-02.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 03 · 摄影师",
+      "file": "cards/cards-03.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 04 · 录音师",
+      "file": "cards/cards-04.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 05 · 灯光师",
+      "file": "cards/cards-05.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 06 · 美术师",
+      "file": "cards/cards-06.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 07 · 放映员",
+      "file": "cards/cards-07.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 08 · 检票员",
+      "file": "cards/cards-08.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 09 · 小吃摊主",
+      "file": "cards/cards-09.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "小卡 10 · 观众",
+      "file": "cards/cards-10.svg",
+      "width": 142,
+      "height": 208,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "贴纸组合",
+      "file": "stickers/stickers-01.svg",
+      "width": 736,
+      "height": 485,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "磁贴 · 导演",
+      "file": "magnets/magnets-01.svg",
+      "width": 353,
+      "height": 237,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "磁贴 · 编剧",
+      "file": "magnets/magnets-02.svg",
+      "width": 353,
+      "height": 237,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "磁贴 · 摄影师",
+      "file": "magnets/magnets-03.svg",
+      "width": 353,
+      "height": 237,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "磁贴 · 录音师",
+      "file": "magnets/magnets-04.svg",
+      "width": 353,
+      "height": 237,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "封面 · 导演",
+      "file": "covers/covers-01.svg",
+      "width": 242,
+      "height": 302,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "封面 · 编剧",
+      "file": "covers/covers-02.svg",
+      "width": 242,
+      "height": 302,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "封面 · 摄影师",
+      "file": "covers/covers-03.svg",
+      "width": 242,
+      "height": 302,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "封面 · 录音师",
+      "file": "covers/covers-04.svg",
+      "width": 242,
+      "height": 302,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "封面 · 灯光师",
+      "file": "covers/covers-05.svg",
+      "width": 242,
+      "height": 302,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "封面 · 美术师",
+      "file": "covers/covers-06.svg",
+      "width": 242,
+      "height": 302,
+      "images": 0,
+      "texts": 3
+    },
+    {
+      "name": "织带 · 导演",
+      "file": "straps/straps-01.svg",
+      "width": 710,
+      "height": 76,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "织带 · 编剧",
+      "file": "straps/straps-02.svg",
+      "width": 710,
+      "height": 76,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "织带 · 摄影师",
+      "file": "straps/straps-03.svg",
+      "width": 710,
+      "height": 76,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "织带 · 录音师",
+      "file": "straps/straps-04.svg",
+      "width": 710,
+      "height": 76,
+      "images": 0,
+      "texts": 2
+    },
+    {
+      "name": "口袋本 · 导演",
+      "file": "notebooks/notebooks-01.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "口袋本 · 编剧",
+      "file": "notebooks/notebooks-02.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "口袋本 · 摄影师",
+      "file": "notebooks/notebooks-03.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "口袋本 · 录音师",
+      "file": "notebooks/notebooks-04.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "口袋本 · 灯光师",
+      "file": "notebooks/notebooks-05.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "口袋本 · 美术师",
+      "file": "notebooks/notebooks-06.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "口袋本 · 放映员",
+      "file": "notebooks/notebooks-07.svg",
+      "width": 160,
+      "height": 169,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "头像挂件 · 导演",
+      "file": "charms/charms-01.svg",
+      "width": 202,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "头像挂件 · 编剧",
+      "file": "charms/charms-02.svg",
+      "width": 202,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "头像挂件 · 摄影师",
+      "file": "charms/charms-03.svg",
+      "width": 202,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "头像挂件 · 录音师",
+      "file": "charms/charms-04.svg",
+      "width": 202,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 导演",
+      "file": "charms/charms-05.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 编剧",
+      "file": "charms/charms-06.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 摄影师",
+      "file": "charms/charms-07.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 录音师",
+      "file": "charms/charms-08.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 灯光师",
+      "file": "charms/charms-09.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 美术师",
+      "file": "charms/charms-10.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 放映员",
+      "file": "charms/charms-11.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 检票员",
+      "file": "charms/charms-12.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 小吃摊主",
+      "file": "charms/charms-13.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "全身挂件 · 观众",
+      "file": "charms/charms-14.svg",
+      "width": 179,
+      "height": 208,
+      "images": 0,
+      "texts": 0
+    },
+    {
+      "name": "摇摇乐 · 导演",
+      "file": "shakers/shakers-01.svg",
+      "width": 351,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "摇摇乐 · 编剧",
+      "file": "shakers/shakers-02.svg",
+      "width": 351,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "摇摇乐 · 摄影师",
+      "file": "shakers/shakers-03.svg",
+      "width": 351,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "摇摇乐 · 录音师",
+      "file": "shakers/shakers-04.svg",
+      "width": 351,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "不倒翁 · 导演",
+      "file": "rockers/rockers-01.svg",
+      "width": 239,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "不倒翁 · 编剧",
+      "file": "rockers/rockers-02.svg",
+      "width": 239,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "不倒翁 · 摄影师",
+      "file": "rockers/rockers-03.svg",
+      "width": 239,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "不倒翁 · 录音师",
+      "file": "rockers/rockers-04.svg",
+      "width": 239,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "不倒翁 · 灯光师",
+      "file": "rockers/rockers-05.svg",
+      "width": 239,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    },
+    {
+      "name": "不倒翁 · 美术师",
+      "file": "rockers/rockers-06.svg",
+      "width": 239,
+      "height": 274,
+      "images": 0,
+      "texts": 1
+    }
+  ]
+}
