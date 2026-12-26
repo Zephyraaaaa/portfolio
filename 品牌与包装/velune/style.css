@@ -109,6 +109,7 @@ figcaption {padding-top:14px;letter-spacing:.075em}
 footer {justify-content:space-between;padding:44px 6vw;font-size:14px}
 footer small {text-align:center;color:var(--dusk)}
 dialog {padding:0;max-height:none;max-width:none;width:100%;height:100%;margin:0;border:none;color:var(--ink);background:#eef2f7}
+dialog:not([open]) {display:none}
 dialog::backdrop {background:#eef2f7}
 body:has(dialog[open]) {overflow:hidden}
 .reader {height:100%;display:grid;grid-template-rows:58px minmax(0,1fr) 68px}
@@ -146,15 +147,13 @@ input {cursor:pointer;accent-color:var(--ink);width:clamp(85px,29vw,450px)}
  .emblem {width:45px;margin-right:auto}
  .emblem img {width:42px}
  .read {font-size:13px;gap:6px}
- .menu {display:block;width:25px;height:42px}
+ .menu {display:block;order:1;width:25px;height:42px}
  .menu span {display:block;height:9px;border:solid currentColor;border-width:1px 0}
  .menu[aria-expanded=true] span {height:0;border-bottom:none}
- header:has(.menu:not([hidden])) nav {display:none}
- header:has(.menu[aria-expanded=true]) nav {display:grid}
- nav {position:absolute;top:100%;background:var(--paper);left:0;right:0;padding:14px 5% 24px;gap:8px;box-shadow:0 20px 25px #172c4612}
+ .menu[aria-expanded=true] + nav {display:grid}
+ nav {display:none;position:absolute;top:100%;background:var(--paper);left:0;right:0;padding:14px 5% 24px;gap:8px;box-shadow:0 20px 25px #172c4612}
  nav a {font-size:15px;padding:5px 0}
  nav a.active {border-color:transparent}
- header:has(.menu[hidden]) nav {display:none}
  .film video {height:auto}
  #play {font-size:12px;gap:7px;left:18%;top:81%;letter-spacing:.03em}
  .play-icon,.expand {width:32px}
