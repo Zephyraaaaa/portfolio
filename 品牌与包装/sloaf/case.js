@@ -5,6 +5,27 @@ const two = n => String(n).padStart(2,'0')
 const library = one('#library')
 const shelf = one('.shelf')
 const viewer = one('#viewer')
+const nativeDialogs = typeof library.showModal === 'function' && typeof viewer.showModal === 'function'
+if(!nativeDialogs){
+ let opener
+ Object.defineProperty(library,'open',{get:()=>library.hasAttribute('open')})
+ library.style.cssText='position:fixed;inset:0;height:100vh;overflow:auto;z-index:100;display:none'
+ library.showModal=()=>{
+  opener=document.activeElement
+  library.setAttribute('open','')
+  library.style.display='block'
+  one('.close',library).focus()
+ }
+ library.close=()=>{
+  library.removeAttribute('open')
+  library.style.display='none'
+  library.dispatchEvent(new Event('close'))
+  opener?.focus()
+ }
+ document.addEventListener('keydown',e=>{
+  if(library.open&&e.key==='Escape')library.close()
+ })
+}
 const chapterSelect = one('select',library)
 const sectionLabels = [...chapterSelect.options].slice(1).map(o=>o.text)
 const stage = one('.stageView')
@@ -114,7 +135,7 @@ function fillIndex(){
    btn.dataset.ref=m.id
    btn.innerHTML='<span><img alt="" width="'+m.w+'" height="'+m.h+'" src="'+m.thumb+'" loading="lazy">'+(m.gif?'<small>GIF</small>':'')+'</span><b></b>'
    one('b',btn).textContent=m.title
-   btn.onclick=()=>showImage(m,subset)
+   btn.onclick=()=>nativeDialogs?showImage(m,subset):location.assign(m.url)
    grid.append(btn)
    if(mode==="gif")indexWatch.observe(one("img",btn))
   }
@@ -175,7 +196,7 @@ function showImage(m,set){
  syncMotion()
 }
 function step(n){if(queue.length)showImage(queue[(slide+n+queue.length)%queue.length],queue)}
-for(const m of works)m.link.onclick=e=>{
+if(nativeDialogs)for(const m of works)m.link.onclick=e=>{
  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
  e.preventDefault()
  showImage(m,works)
