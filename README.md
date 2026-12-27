@@ -11,6 +11,8 @@
 
 ## 案例合集
 
+- [单只袜子俱乐部 · Odd Sock Club](品牌与包装/odd-sock-club/) · 怪趣少女拼贴风品牌视觉，含字标、角色、包装、布袋与 A4 试印稿。
+
 - [IP 四联展板与鼠标集群视频工作流](工具与工作流/ip-exhibition-boards/) · Python、SVG 与 Illustrator 分层出片，附云朵放映社样例、94 份独立 SVG 和 30 秒演示视频。
 - [《锦纹寻踪》 · 侗锦剧情解谜](%E4%BA%A4%E4%BA%92%E4%B8%8E%203D/jinwen-xunzong/) · 原版 Windows 课程 Demo，附设计展板、美术和视频素材。
 - [绒月 Velune · 彩妆品牌设计](%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/velune/) · 从缎带回环到六款彩妆，延展至购物 App 与线下门店。[浏览完整案例](https://zephyraaaaa.github.io/portfolio/%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/velune/) · [观看 7 秒短片](https://zephyraaaaa.github.io/portfolio/%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/velune/#film)
@@ -21,3 +23,4 @@
 - [2026 视觉作品集 · MOMO 等四个案例](%E5%93%81%E7%89%8C%E4%B8%8E%E5%8C%85%E8%A3%85/visual-portfolio-2026/) · 品牌识别、数字体验与文创设计。
 - [绘本《马骨胡的传说》](%E6%8F%92%E7%94%BB%E4%B8%8E%E5%87%BA%E7%89%88/horse-bone-hu/) · 壮族民间传说、绘本装帧与明信片设计。
 - [《桂迹邮记》](%E6%8F%92%E7%94%BB%E4%B8%8E%E5%87%BA%E7%89%88/gui-ji-post/) · 广西民族文化主题风琴折页绘本。
+
