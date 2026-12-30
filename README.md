@@ -11,6 +11,8 @@
 
 ## 案例合集
 
+- [《墨染桂电 · 湖面焰彩》](动态影像/mo-ran-gui-dian/) · 跟随燕子飞过从水墨线稿渐变为彩色的校园。[播放 49 秒无声版](https://zephyraaaaa.github.io/portfolio/动态影像/mo-ran-gui-dian/)
+
 - [单只袜子俱乐部 · Odd Sock Club](品牌与包装/odd-sock-club/) · 怪趣少女拼贴风品牌视觉，含字标、角色、包装、布袋与 A4 试印稿。
 
 - [IP 四联展板与鼠标集群视频工作流](工具与工作流/ip-exhibition-boards/) · Python、SVG 与 Illustrator 分层出片，附云朵放映社样例、94 份独立 SVG 和 30 秒演示视频。
